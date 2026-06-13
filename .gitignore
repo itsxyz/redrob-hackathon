@@ -1,0 +1,7 @@
+candidates.jsonl
+candidates.jsonl.gz
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+submission.csv
